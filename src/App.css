@@ -1,0 +1,44 @@
+.App {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.calculator {
+  width: 300px;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.input-field {
+  width: 100%;
+  font-size: 20px;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 10px;
+}
+
+.buttons button {
+  font-size: 24px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buttons button.equal-button {
+  grid-column: span 2;
+  background-color: #f39c12;
+  color: white;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 24px;
+}
